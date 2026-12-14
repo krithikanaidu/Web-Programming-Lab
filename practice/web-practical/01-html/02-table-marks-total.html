@@ -1,0 +1,33 @@
+<!-- TASK: Table of student names and marks, display their total marks as well.
+     FILE: this one file (HTML + small script).  RUN: open in browser. -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"><title>Marks Table</title>
+  <style>
+    table { border-collapse: collapse; width: 60%; margin: 30px auto; font-family: Arial; }
+    th, td { border: 1px solid #999; padding: 10px; text-align: center; }
+    th { background: #4f46e5; color: white; }
+  </style>
+</head>
+<body>
+  <!-- Version A: marks of 3 subjects per student, total computed by script -->
+  <table id="marks">
+    <tr><th>Name</th><th>Maths</th><th>Science</th><th>English</th><th>Total</th></tr>
+    <tr><td>Asha</td><td>85</td><td>78</td><td>90</td><td></td></tr>
+    <tr><td>Ravi</td><td>72</td><td>65</td><td>80</td><td></td></tr>
+    <tr><td>Meera</td><td>90</td><td>88</td><td>95</td><td></td></tr>
+  </table>
+
+  <script>
+    const rows = document.querySelectorAll('#marks tr');
+    for (let i = 1; i < rows.length; i++) {          // i = 1 skips the header row
+      let total = 0;
+      for (let j = 1; j <= 3; j++) {                 // columns 1..3 are the marks
+        total += parseInt(rows[i].cells[j].textContent);
+      }
+      rows[i].cells[4].textContent = total;          // column 4 = Total
+    }
+  </script>
+</body>
+</html>

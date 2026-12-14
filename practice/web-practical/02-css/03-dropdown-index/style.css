@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+ul { list-style: none; }
+
+.menu { display: flex; background: #1e1b4b; }
+.menu a { display: block; padding: 14px 22px; color: white; text-decoration: none; }
+.menu a:hover { background: #4f46e5; }
+
+/* THE 4 KEY RULES */
+.dropdown { position: relative; }               /* 1. parent is the anchor */
+.dropdown-content {
+  display: none;                                /* 2. hidden by default */
+  position: absolute;                           /* 3. floats under the parent */
+  top: 100%; left: 0;
+  min-width: 170px;
+  background: #312e81;
+  box-shadow: 0 6px 12px rgba(0,0,0,.3);
+}
+.dropdown:hover .dropdown-content { display: block; }   /* 4. show on hover */

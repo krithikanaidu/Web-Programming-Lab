@@ -1,0 +1,24 @@
+<!-- TASK: Take two numbers, add/subtract/multiply/divide, display the result.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two Number Calculator</title>
+  <link rel="stylesheet" href="../common.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Two Number Calculator</h2>
+    <input type="number" id="n1" placeholder="Number 1">
+    <input type="number" id="n2" placeholder="Number 2">
+    <button onclick="calc('+')">Add</button>
+    <button onclick="calc('-')">Subtract</button>
+    <button onclick="calc('*')">Multiply</button>
+    <button onclick="calc('/')">Divide</button>
+    <p id="result"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

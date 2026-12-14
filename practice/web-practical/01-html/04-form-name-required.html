@@ -1,0 +1,25 @@
+<!-- TASK: Name field; if empty on submit show alert "Name is required".
+     FILE: this one file.  KEY IDEA: onsubmit="return validate()" and return false to stop submission. -->
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Name Required</title></head>
+<body>
+  <form onsubmit="return validate()">
+    <label for="name">Name:</label>
+    <input type="text" id="name">
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    function validate() {
+      const name = document.getElementById('name').value.trim();
+      if (name === '') {
+        alert('Name is required');
+        return false;
+      }
+      alert('Welcome, ' + name);
+      return true;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!-- TASK: Dropdown menu ("Index" with sub-items) using only CSS.
+     FILES: index.html (this) + style.css.  RUN: open index.html in browser. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03-dropdown-index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+    <li class="dropdown">
+      <a href="#">Index &#9662;</a>
+      <ul class="dropdown-content">
+        <li><a href="#html">HTML</a></li>
+        <li><a href="#css">CSS</a></li>
+        <li><a href="#js">JavaScript</a></li>
+        <li><a href="#react">React</a></li>
+      </ul>
+    </li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</body>
+</html>

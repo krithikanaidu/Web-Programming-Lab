@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+
+nav {
+  display: flex;                    /* puts logo and list in a row */
+  justify-content: space-between;   /* logo left, links right */
+  align-items: center;
+  background: #1e1b4b;
+  padding: 14px 30px;
+}
+.logo { color: white; font-size: 22px; font-weight: bold; }
+nav ul { list-style: none; display: flex; gap: 24px; }
+nav a { color: white; text-decoration: none; padding: 6px 10px; border-radius: 6px; transition: 0.3s; }
+nav a:hover { background: #4f46e5; color: #facc15; }
+nav a.active { border-bottom: 3px solid #facc15; }

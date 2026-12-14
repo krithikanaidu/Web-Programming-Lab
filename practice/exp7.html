@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Result Calculator</h2>
+
+    <p>Input your result : </p>
+    <input type="number" id="marks">
+    <button onclick="calResult()">submit</button>
+    <p>YOU HAVE </p>
+    <p id="result"></p>
+
+    <script>
+        function calResult(){
+            const marks = Number(document.getElementById('marks').value);
+            const result =  marks > 40 ? "passED" : "failed";
+            document.getElementById('result').textContent = result;
+        }
+    </script>
+</body>
+</html>

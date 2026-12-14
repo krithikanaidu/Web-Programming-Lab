@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zoom image</title>
+    <style>
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 30px 50px;
+            padding: 0;
+        }
+        .card {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 24px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0 0 0);
+        }
+        .placeholder {
+            width: 150px;
+            height: 150px;
+            background: lightblue;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        button {
+            background-color: crimson;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            padding: 18px 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Zoom Button</h2>
+        <div id="box" class="placeholder">Image</div>
+        <br>
+        <button onclick="zoomIn()">Zoom +</button>
+        <button onclick="zoomOut()">Zoom -</button>
+        <button onclick="reset()">Reset</button>
+    </div>
+    <script>
+        let size = 150;
+        const box = document.getElementById('box');
+
+        function update(){
+            box.style.width = size + 'px';
+            box.style.height = size + 'px';
+        }
+        function zoomIn() {
+            size += 30; update();
+        }
+        function zoomOut() {
+            if (size > 60) size -= 30; update();
+        }
+        function reset() {
+            size = 150;
+            update();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+Test the CRUD API from a second terminal (works offline, no Postman needed).
+On Windows PowerShell use curl.exe instead of curl, and put the JSON in double quotes escaped as \"
+
+# READ all / one
+curl http://localhost:3000/users
+curl http://localhost:3000/users/1
+
+# CREATE
+curl -X POST -H "Content-Type: application/json" -d '{"name":"Meera","email":"meera@example.com"}' http://localhost:3000/users
+
+# UPDATE
+curl -X PUT -H "Content-Type: application/json" -d '{"name":"Asha K"}' http://localhost:3000/users/1
+
+# DELETE
+curl -X DELETE http://localhost:3000/users/2
+
+No curl? Use the browser for GET only, or this in the browser console (F12) while on any page:
+fetch('http://localhost:3000/users', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({name:'Test'})}).then(r=>r.json()).then(console.log)

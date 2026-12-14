@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pyramid</title>
+</head>
+
+<body>
+    <p>Pyramid</p>
+    <p>Rows : </p>
+    <input type="number" id="rows" placeholder="enter number of rows">
+    <button onclick="generate()">Submit</button>
+    <p>OUTPUT: </p>
+    <pre id="output"></pre>
+
+    <script>
+        function generate() {
+            let n = Number(document.getElementById("rows").value);
+
+            let pattern = "";
+
+            for (i = 1; i <= n; i++) {
+                for (j = 1; j <= n - 1; j++) {
+                    pattern += " ";
+                }
+                for (k = 1; k <= (2*i - 1); k++) {
+                    pattern += "*";
+                }
+                pattern += "\n";
+            }
+
+            document.getElementById("output").textContent = pattern;
+        }
+    </script>
+</body>
+
+</html>

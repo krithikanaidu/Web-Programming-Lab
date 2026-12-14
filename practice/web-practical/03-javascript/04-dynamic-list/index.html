@@ -1,0 +1,20 @@
+<!-- TASK: Add items to a list using input; click an item to remove it. Manipulate HTML dynamically.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic List (add / remove)</title>
+  <link rel="stylesheet" href="../common.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Dynamic List (add / remove)</h2>
+    <input id="task" placeholder="Enter a task">
+    <button onclick="addItem()">Add</button>
+    <ul id="list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; }
+.wrap { max-width: 500px; margin: 50px auto; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+
+.b1 { padding: 12px 24px; border: none; border-radius: 8px; background: #4f46e5; color: white; transition: 0.3s; cursor: pointer; }
+.b1:hover { transform: scale(1.15); }
+
+.b2 { padding: 12px 24px; border: 2px solid #4f46e5; border-radius: 8px; background: white; color: #4f46e5; cursor: pointer; transition: 0.3s; }
+.b2:hover { background: #4f46e5; color: white; }
+
+.img { width: 150px; height: 150px; background: #c7d2fe; display: flex; justify-content: center; align-items: center; border-radius: 12px; transition: 0.4s; }
+.img:hover { width: 220px; height: 220px; background: #a5b4fc; }
+
+.underline { position: relative; text-decoration: none; color: #1e1b4b; font-size: 20px; }
+.underline::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 0; height: 3px; background: #facc15; transition: 0.3s; }
+.underline:hover::after { width: 100%; }
+
+.flip { width: 140px; padding: 30px; text-align: center; background: #fde68a; border-radius: 12px; transition: 0.5s; }
+.flip:hover { transform: rotate(10deg) scale(1.1); background: #fca5a5; }

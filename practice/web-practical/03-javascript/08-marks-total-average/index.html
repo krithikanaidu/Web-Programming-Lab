@@ -1,0 +1,22 @@
+<!-- TASK: Marks of 3 subjects; show total, average and pass/fail grade.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marks: Total and Average</title>
+  <link rel="stylesheet" href="../common.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Marks: Total and Average</h2>
+    <input type="number" id="m1" placeholder="Subject 1">
+    <input type="number" id="m2" placeholder="Subject 2">
+    <input type="number" id="m3" placeholder="Subject 3">
+    <button onclick="calculate()">Calculate</button>
+    <p id="result"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

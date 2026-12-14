@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>BANGTAN</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--divide your code into 3 sections HEADER, MAIN, FOOTER-->
+        <header>
+            <!--Use the nav command for creating a nav bar-->
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <!--Use sections along with its id for better code readablility and usability-->
+            <section id="home"><h1>BANGTAN SONYEODAN</h1><p>DUL! SET!</p></section>
+            <section id="form">
+                <form action="">
+                    <label for="n3">Number 1</label>
+                    <input type="number" id="n3">
+                    <input type="text" placeholder="Name" required>
+                    <select name="" id="op">
+                        <option value="Jin">Jin</option>
+                        <option value="Rm">RM</option>
+                    </select>
+                    <button type="button">Submit</button>
+                </form>
+            </section>
+            <!--Drop down menu-->
+            <br>
+            <ul class="menu">
+                <li><a href="#">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">Index</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#html">HTML</a></li>
+                        <li><a href="#css">CSS</a></li>
+                        <li><a href="#js">Javascript</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <br>
+            <section>
+                <h2>Calculator</h2>
+                <input type="number" id="n1" placeholder="Number 1">
+                <input type="number" id="n2" placeholder="Number 2">
+                <button onclick="calc('+')">Add</button>
+                <button onclick="calc('-')">Subtract</button>
+                <button onclick="calc('*')">Multiply</button>
+                <button onclick="calc('/')">Divide</button>
+                <p id="result"></p>
+            </section> 
+            <br> 
+
+            <section>
+                <button id="btn">Show / Hide</button>
+                <p id="msg" style="display:none">hello, I apperared!</p>
+            </section>
+        </main>
+        <footer>&copy; 2013</footer>
+        <!--write scripts in a different file for eg. script.js-->
+        <script src="script.js"></script>
+    </body>
+</html>

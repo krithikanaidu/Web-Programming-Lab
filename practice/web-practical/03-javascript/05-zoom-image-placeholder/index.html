@@ -1,0 +1,24 @@
+<!-- TASK: Zoom button makes the image placeholder bigger each click.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zoom Button</title>
+  <link rel="stylesheet" href="../common.css">
+  <style>
+    .placeholder { width: 150px; height: 150px; background: #c7d2fe; border-radius: 10px; display: flex; align-items: center; justify-content: center; transition: 0.3s; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Zoom Button</h2>
+    <div id="box" class="placeholder">Image</div>
+    <button onclick="zoomIn()">Zoom +</button>
+    <button onclick="zoomOut()">Zoom -</button>
+    <button onclick="reset()">Reset</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

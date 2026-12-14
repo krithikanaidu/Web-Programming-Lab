@@ -1,0 +1,20 @@
+<!-- TASK: Show name when entered, otherwise show "Name is required" (and an alert).
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Name Validation</title>
+  <link rel="stylesheet" href="../common.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Name Validation</h2>
+    <input id="name" placeholder="Enter your name">
+    <button onclick="submitName()">Submit</button>
+    <p id="result"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

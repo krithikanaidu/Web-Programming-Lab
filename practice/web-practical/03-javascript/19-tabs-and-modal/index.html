@@ -1,0 +1,33 @@
+<!-- TASK: PREDICTED: switch tab content on click; open/close popup.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabs + Popup (modal)</title>
+  <link rel="stylesheet" href="../common.css">
+  <style>
+    .tab { padding: 14px; background: #eef2ff; border-radius: 8px; margin-top: 8px; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); justify-content: center; align-items: center; }
+    .modal-box { background: white; padding: 30px; border-radius: 12px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Tabs + Popup (modal)</h2>
+    <div class="tabs">
+      <button onclick="openTab('t1')">HTML</button>
+      <button onclick="openTab('t2')">CSS</button>
+      <button onclick="openTab('t3')">JS</button>
+    </div>
+    <div id="t1" class="tab">HTML gives structure.</div>
+    <div id="t2" class="tab" style="display:none">CSS gives style.</div>
+    <div id="t3" class="tab" style="display:none">JS gives behaviour.</div>
+    <hr>
+    <button onclick="document.getElementById('modal').style.display='flex'">Open popup</button>
+    <div id="modal" class="modal"><div class="modal-box"><p>This is a popup!</p><button onclick="document.getElementById('modal').style.display='none'">Close</button></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

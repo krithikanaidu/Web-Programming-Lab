@@ -1,0 +1,17 @@
+# 1. register a normal user and an admin
+curl -X POST -H "Content-Type: application/json" -d '{"username":"asha","password":"1234"}' http://localhost:3000/register
+curl -X POST -H "Content-Type: application/json" -d '{"username":"boss","password":"1234","role":"admin"}' http://localhost:3000/register
+
+# 2. login -> copy the token from the response
+curl -X POST -H "Content-Type: application/json" -d '{"username":"asha","password":"1234"}' http://localhost:3000/login
+
+# 3. call protected routes with the token
+curl -H "Authorization: Bearer PASTE_TOKEN_HERE" http://localhost:3000/profile
+curl -H "Authorization: Bearer PASTE_TOKEN_HERE" http://localhost:3000/admin      <- 403 for a normal user
+
+# 4. without a token -> 401
+curl http://localhost:3000/profile
+
+VIVA: JWT = header.payload.signature (base64). Server signs with a secret; client sends it in the Authorization header;
+server verifies the signature, so no session storage is needed. OIDC (OpenID Connect) = an identity layer on top of OAuth 2.0
+that returns an ID token (a JWT) after login with a provider such as Google.

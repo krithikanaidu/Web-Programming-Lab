@@ -1,0 +1,35 @@
+<!-- TASK: Ordered and unordered lists (also nested), with CSS.  FILE: this one file. -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"><title>Lists</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+    ul.fancy { list-style-type: square; color: #4f46e5; }
+    ol.steps { list-style-type: upper-roman; color: #9333ea; }
+    li { margin: 6px 0; }
+    li:hover { background: #e0e7ff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h3>Unordered list</h3>
+  <ul class="fancy"><li>Apple</li><li>Banana</li><li>Mango</li></ul>
+
+  <h3>Ordered list</h3>
+  <ol class="steps"><li>Open editor</li><li>Write code</li><li>Run it</li></ol>
+
+  <h3>Nested list</h3>
+  <ul>
+    <li>Frontend
+      <ul><li>HTML</li><li>CSS</li><li>React</li></ul>
+    </li>
+    <li>Backend
+      <ul><li>Node.js</li><li>Express</li></ul>
+    </li>
+  </ul>
+
+  <h3>Ordered list types</h3>
+  <ol type="a"><li>one</li><li>two</li></ol>
+  <ol type="1" start="5"><li>starts from five</li><li>six</li></ol>
+</body>
+</html>

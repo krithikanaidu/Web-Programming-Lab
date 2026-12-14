@@ -1,0 +1,31 @@
+<!-- EXPERIMENT 5 (browser version): a tiny event-loop visualizer.
+     FILE: this one file. RUN: open in browser, click the button, watch the log order. -->
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Event Loop</title>
+<style>
+  body { font-family: Arial; max-width: 600px; margin: 30px auto; }
+  .col { display: inline-block; vertical-align: top; width: 30%; min-height: 120px; border: 2px solid #4f46e5; margin: 4px; padding: 8px; border-radius: 8px; }
+  li { margin: 4px 0; }
+</style></head>
+<body>
+  <h2>Event Loop Visualizer</h2>
+  <button onclick="run()">Run</button> <button onclick="location.reload()">Reset</button>
+  <div><div class="col"><b>Call Stack / Sync</b><ol id="sync"></ol></div>
+       <div class="col"><b>Microtasks (promise)</b><ol id="micro"></ol></div>
+       <div class="col"><b>Macrotasks (timeout)</b><ol id="macro"></ol></div></div>
+  <h3>Actual execution order</h3><ol id="order"></ol>
+<script>
+  function log(col, text) {
+    document.getElementById(col).innerHTML += '<li>' + text + '</li>';
+    document.getElementById('order').innerHTML += '<li>' + text + '</li>';
+  }
+  function run() {
+    log('sync', 'Script start');
+    setTimeout(() => log('macro', 'setTimeout callback'), 0);
+    Promise.resolve().then(() => log('micro', 'Promise.then callback'));
+    log('sync', 'Script end');
+  }
+</script>
+</body>
+</html>

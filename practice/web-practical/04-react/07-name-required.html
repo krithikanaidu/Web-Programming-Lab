@@ -1,0 +1,52 @@
+<!-- TASK: Display name when entered; when empty display "Name is required".
+     FILE: this one file. Needs ../lib/ folder (react, react-dom, babel) - already included, works OFFLINE.
+     RUN: double-click to open in browser (do not rename/move the lib folder).
+     IF THE LAB HAS VITE/CRA INSTEAD: paste the components into src/App.jsx, add at top
+          import { useState, useEffect } from 'react';
+     and at the bottom:  export default App;   (delete the ReactDOM line and the "const { useState } = React" line). -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Name Required</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; }
+    .card { max-width: 460px; margin: 40px auto; background: white; padding: 24px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,.1); }
+    h2 { margin-top: 0; color: #1e1b4b; }
+    input, select { padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; margin: 6px 4px 6px 0; }
+    input:focus { outline: none; border-color: #4f46e5; }
+    button { background: #4f46e5; color: white; border: none; padding: 10px 18px; border-radius: 8px; font-size: 16px; cursor: pointer; margin: 4px 4px 4px 0; transition: 0.3s; }
+    button:hover { background: #3730a3; }
+    .error { color: #dc2626; } .ok { color: #16a34a; }
+    .book { border: 1px solid #ddd; border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="lib/react.development.js"></script>
+  <script src="lib/react-dom.development.js"></script>
+  <script src="lib/babel.min.js"></script>
+
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+
+    function NameBox({ label }) {
+      const [name, setName] = useState('');
+      return (
+        <div className="card">
+          <h2>{label}</h2>
+          <input value={name} onChange={e => setName(e.target.value)} placeholder="Enter name" />
+          {name.trim() === ''
+            ? <p className="error">Name is required</p>
+            : <p className="ok">Hello, {name}!</p>}
+        </div>
+      );
+    }
+    function App() { return <NameBox label="Your Name" />; }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>

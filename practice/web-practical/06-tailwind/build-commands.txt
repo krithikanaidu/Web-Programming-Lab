@@ -1,0 +1,23 @@
+HOW TO SET UP TAILWIND FROM ZERO (do this once at home, then it works offline)
+
+mkdir mysite && cd mysite
+npm init -y
+npm install -D tailwindcss@3
+npx tailwindcss init                  <- creates tailwind.config.js
+# edit tailwind.config.js:  content: ['./*.html']
+# create input.css with the 3 @tailwind lines
+npx tailwindcss -i ./input.css -o ./output.css --watch    <- builds output.css, keeps watching
+# in index.html:  <link href="output.css" rel="stylesheet">
+
+IN THIS FOLDER (node_modules is in the parent folder, so run from the project root):
+  cd ..   (web-practical)
+  npx tailwindcss -c 06-tailwind/tailwind.config.js -i 06-tailwind/input.css -o 06-tailwind/output.css
+
+Class cheat sheet:
+  layout   flex  grid  grid-cols-3  gap-4  justify-between  items-center  mx-auto  max-w-4xl
+  spacing  p-4  px-6  py-2  m-4  mt-8  space-x-4        (1 unit = 4px)
+  color    bg-indigo-600  text-white  text-gray-700  bg-gray-100
+  text     text-xl  text-3xl  font-bold  text-center
+  shape    rounded-lg  rounded-full  shadow-md  border
+  states   hover:bg-indigo-800  focus:ring-2  transition
+  responsive  md:grid-cols-3  sm:flex   (mobile first; md: = tablet and up)

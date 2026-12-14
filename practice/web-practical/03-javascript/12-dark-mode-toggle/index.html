@@ -1,0 +1,25 @@
+<!-- TASK: PREDICTED: button toggles dark/light theme using a CSS class.
+     FILES: index.html (this) + script.js (+ ../common.css for looks).
+     RUN: open index.html in browser. F12 > Console to see errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dark Mode Toggle</title>
+  <link rel="stylesheet" href="../common.css">
+  <style>
+    body.dark { background: #111827; color: white; }
+    body.dark .card { background: #1f2937; color: white; }
+    body.dark h2 { color: #facc15; }
+    body { transition: 0.3s; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Dark Mode Toggle</h2>
+    <p>Click the button to switch theme.</p>
+    <button id="themeBtn">Toggle Dark Mode</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
